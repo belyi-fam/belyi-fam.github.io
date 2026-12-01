@@ -4,9 +4,9 @@ import '@/app/output.css';
 // 7pm MST = 9pm EST = 2am UTC next day
 // Day 1 unlocks Dec 2 at 7pm MST (Dec 3 at 2am UTC)
 // Day 12 unlocks Dec 13 at 7pm MST (Dec 14 at 2am UTC)
-const YEAR = 2025;
+const YEAR = 2026;
 const DAYS = 12;
-const UNLOCK_HOUR_UTC = 2; // 2am UTC = 7pm MST = 9pm EST
+const UNLOCK_HOUR_UTC = 0; // 12am UTC = 5pm MST = 7pm EST
 
 function getUnlockTime(day: number): Date {
   // Day 1 unlocks on Dec 2, Day 2 on Dec 3, etc.
@@ -64,7 +64,7 @@ const AOCTimer = () => {
       <div className="max-w-2xl mx-auto px-4 py-8">
         <header className="text-center mb-8">
           <h1 className="text-4xl font-bold text-[#00cc00] mb-2">
-            🎄 Advent of Code 2025 🎄
+            🎄 Advent of Code 2026 🎄
           </h1>
           <p className="text-[#009900]">Family Edition - Days 1-12</p>
         </header>
@@ -129,7 +129,7 @@ const AOCTimer = () => {
             </a>
             <span>  &#x2014;  </span>
             <a
-              href="https://adventofcode.com/2025/leaderboard/private/view/987074"
+              href="https://adventofcode.com/2026/leaderboard/private/view/987074"
               target="-blank"
               rel="noopener noreferrer"
               className="text-[#000099] hover:text-[#0000cc]"
