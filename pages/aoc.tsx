@@ -6,7 +6,7 @@ import '@/app/output.css';
 // Day 12 unlocks Dec 13 at 7pm MST (Dec 14 at 2am UTC)
 const YEAR = 2026;
 const DAYS = 12;
-const UNLOCK_HOUR_UTC = 2; // 2am UTC = 7pm MST = 9pm EST
+const UNLOCK_HOUR_UTC = 0; // 12am UTC = 5pm MST = 7pm EST
 
 function getUnlockTime(day: number): Date {
   // Day 1 unlocks on Dec 2, Day 2 on Dec 3, etc.
